@@ -1,0 +1,37 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="All filters passed">
+##bcftoolsVersion=1.23.1+htslib-1.23
+##bcftoolsCommand=mpileup -Ou -f /mnt/miniwdl_task_container/work/_miniwdl_inputs/0/chr.fa -R /mnt/miniwdl_task_container/work/_miniwdl_inputs/0/test.bed /mnt/miniwdl_task_container/work/_miniwdl_inputs/0/sample.bam
+##reference=file:///mnt/miniwdl_task_container/work/_miniwdl_inputs/0/chr.fa
+##contig=<ID=chr,length=10000>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##INFO=<ID=INDEL,Number=0,Type=Flag,Description="Indicates that the variant is an INDEL.">
+##INFO=<ID=IDV,Number=1,Type=Integer,Description="Maximum number of raw reads supporting an indel">
+##INFO=<ID=IMF,Number=1,Type=Float,Description="Maximum fraction of raw reads supporting an indel">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Raw read depth">
+##INFO=<ID=VDB,Number=1,Type=Float,Description="Variant Distance Bias for filtering splice-site artefacts in RNA-seq data (bigger is better)",Version="3">
+##INFO=<ID=RPBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Read Position Bias (closer to 0 is better)">
+##INFO=<ID=MQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality Bias (closer to 0 is better)">
+##INFO=<ID=BQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Base Quality Bias (closer to 0 is better)">
+##INFO=<ID=MQSBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality vs Strand Bias (closer to 0 is better)">
+##INFO=<ID=SCBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Soft-Clip Length Bias (closer to 0 is better)">
+##INFO=<ID=SGB,Number=1,Type=Float,Description="Segregation based metric, http://samtools.github.io/bcftools/rd-SegBias.pdf">
+##INFO=<ID=MQ0F,Number=1,Type=Float,Description="Fraction of MQ0 reads (smaller is better)">
+##FORMAT=<ID=PL,Number=G,Type=Integer,Description="List of Phred-scaled genotype likelihoods">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths (high-quality bases)">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##INFO=<ID=AC,Number=A,Type=Integer,Description="Allele count in genotypes for each ALT allele, in the same order as listed">
+##INFO=<ID=AN,Number=1,Type=Integer,Description="Total number of alleles in called genotypes">
+##INFO=<ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+##INFO=<ID=MQ,Number=1,Type=Integer,Description="Average mapping quality">
+##bcftools_callVersion=1.23.1+htslib-1.23
+##bcftools_callCommand=call -mv --output-type v --output .//sample.call.vcf; Date=Mon Dec  7 15:35:10 2026
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	test
+chr	1508	rs11702450	C	T	18.4764	.	DP=2;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=48	GT:PL:AD	1/1:48,3,0:0,1
+chr	1516	rs843345	T	C	18.4764	.	DP=2;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=48	GT:PL:AD	1/1:48,3,0:0,1
+chr	1517	rs1058018	G	A	18.4764	.	DP=2;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=48	GT:PL:AD	1/1:48,3,0:0,1
+chr	1521	.	C	T	18.4764	.	DP=2;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=48	GT:PL:AD	1/1:48,3,0:0,1
+chr	1529	.	G	C	18.4764	.	DP=2;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=48	GT:PL:AD	1/1:48,3,0:0,1
+chr	1726	.	G	A	20.4535	.	DP=2;SGB=-0.379885;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=50	GT:PL:AD	1/1:50,3,0:0,1
+chr	4762	rs352169	A	T	225.417	.	DP=28;VDB=0.216562;SGB=-0.692717;MQSBZ=0;MQ0F=0;AC=2;AN=2;DP4=0,0,12,11;MQ=60	GT:PL:AD	1/1:255,69,0:0,23
+chr	4764	.	G	T	225.417	.	DP=28;VDB=0.219588;SGB=-0.692717;MQSBZ=0;MQ0F=0;AC=2;AN=2;DP4=0,0,12,11;MQ=60	GT:PL:AD	1/1:255,69,0:0,23
